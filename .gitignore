@@ -14,9 +14,6 @@ dist/
 *.db-wal
 
 # Environment
-.env
-.env.local
-.env.production
 
 # macOS
 .DS_Store
@@ -25,7 +22,6 @@ dist/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -43,3 +39,4 @@ stingers/
 
 # Internal design docs and superpowers specs/plans live at the muxshed root, not in this public repo.
 docs/
+config.bat
